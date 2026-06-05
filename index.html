@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omkar Kalyanaraman | Data Analytics & Programming</title>
+<meta name="description" content="Omkar Kalyanaraman — BCA student, aspiring Data Analyst and Programmer skilled in Python, C, SQL, Excel and Networking.">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --accent:#38bdf8; --accent2:#818cf8; }
+  html { scroll-behavior:smooth; }
+  body { font-family:'Inter',sans-serif; background:#0b1120; color:#e2e8f0; }
+  h1,h2,h3,.font-display { font-family:'Space Grotesk',sans-serif; }
+  .gradient-text { background:linear-gradient(90deg,#38bdf8,#818cf8,#c084fc); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .glass { background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); backdrop-filter:blur(10px); }
+  .glass:hover { border-color:rgba(56,189,248,0.4); transform:translateY(-4px); }
+  .glass { transition:all .3s ease; }
+  .blob { position:absolute; border-radius:50%; filter:blur(90px); opacity:.4; z-index:0; }
+  .reveal { opacity:0; transform:translateY(30px); transition:all .7s ease; }
+  .reveal.show { opacity:1; transform:translateY(0); }
+  .skill-bar > span { display:block; height:100%; border-radius:999px; width:0; transition:width 1.4s cubic-bezier(.2,.8,.2,1); background:linear-gradient(90deg,#38bdf8,#818cf8); }
+  ::-webkit-scrollbar { width:10px; } ::-webkit-scrollbar-track { background:#0b1120; } ::-webkit-scrollbar-thumb { background:#1e293b; border-radius:9px; }
+  .nav-link { position:relative; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-4px; width:0; height:2px; background:var(--accent); transition:width .3s; }
+  .nav-link:hover::after { width:100%; }
+</style>
+</head>
+<body class="overflow-x-hidden">
+
+<!-- NAV -->
+<header class="fixed top-0 inset-x-0 z-50 transition-all" id="nav">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#home" class="font-display font-bold text-lg tracking-tight">OK<span class="gradient-text">.</span></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#courses" class="nav-link">Courses</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="#contact" class="text-sm font-semibold px-4 py-2 rounded-full bg-sky-500/90 hover:bg-sky-400 text-slate-900 transition">Get in touch</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center pt-24 pb-16">
+  <div class="blob w-96 h-96 bg-sky-500 -top-20 -left-20"></div>
+  <div class="blob w-96 h-96 bg-indigo-500 top-40 right-0"></div>
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-5 gap-10 items-center relative z-10">
+    <div class="md:col-span-3">
+      <p class="text-sky-400 font-medium mb-4 tracking-wide">👋 Hello, I'm</p>
+      <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-5">Omkar <span class="gradient-text">Kalyanaraman</span></h1>
+      <p class="text-xl md:text-2xl text-slate-300 font-display mb-6">Aspiring <span class="text-sky-300">Data Analyst</span> &amp; <span class="text-indigo-300">Programmer</span></p>
+      <p class="text-slate-400 max-w-xl leading-relaxed mb-8">A motivated BCA student (3rd year) passionate about turning data into insight and building clean, efficient code. Currently sharpening my craft as an intern at <span class="text-slate-200 font-medium">IIT Palakkad</span>, and actively seeking opportunities in data analytics and software development.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact" class="px-6 py-3 rounded-full bg-gradient-to-r from-sky-500 to-indigo-500 text-slate-900 font-semibold hover:opacity-90 transition">Let's connect</a>
+        <a href="#skills" class="px-6 py-3 rounded-full border border-slate-600 hover:border-sky-400 hover:text-sky-300 transition font-medium">View my skills</a>
+      </div>
+      <div class="flex gap-5 mt-8 text-slate-400">
+        <a href="https://www.linkedin.com/in/omkar-kalyanaraman-9846a85b7" target="_blank" rel="noopener" class="hover:text-sky-400 transition" title="LinkedIn">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.97 0-1.75-.79-1.75-1.76s.78-1.75 1.75-1.75 1.75.79 1.75 1.75-.78 1.76-1.75 1.76zm13.5 12.27h-3v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96v5.7h-3v-11h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59v6.47z"/></svg>
+        </a>
+        <a href="tel:+919846857357" class="hover:text-sky-400 transition" title="Call">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.5 4.5a1 1 0 01-.5 1.21l-2.26 1.13a11 11 0 005.52 5.52l1.13-2.26a1 1 0 011.21-.5l4.5 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="md:col-span-2 flex justify-center">
+      <div class="relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-sky-500 to-indigo-500 rounded-full blur-2xl opacity-50"></div>
+        <div class="relative w-56 h-56 md:w-72 md:h-72 rounded-full bg-gradient-to-br from-sky-500/30 to-indigo-500/30 border-2 border-sky-400/40 flex items-center justify-center">
+          <span class="font-display text-7xl md:text-8xl font-bold gradient-text">OK</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 relative">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal">
+      <p class="text-sky-400 font-medium mb-2">01 — About</p>
+      <h2 class="text-4xl font-bold mb-10">Who I Am</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="md:col-span-2 glass rounded-2xl p-8 reveal">
+        <p class="text-slate-300 leading-relaxed mb-4">I'm <span class="text-white font-semibold">Omkar Kalyanaraman</span>, a third-year Bachelor of Computer Applications (BCA) student with a strong interest in data analytics, programming, and computer networks.</p>
+        <p class="text-slate-400 leading-relaxed mb-4">Beyond my degree, I've invested in continuous learning — completing specialised add-on courses from <span class="text-sky-300">IIT Bombay</span> and a focused certification in <span class="text-indigo-300">Data Analytics</span> from Srishti Innovative. These experiences have helped me bridge academic theory with practical, real-world tools.</p>
+        <p class="text-slate-400 leading-relaxed">Right now, I'm gaining hands-on industry exposure through an internship at <span class="text-white font-medium">IIT Palakkad</span>, while building a growing professional network on LinkedIn.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-1 gap-4 reveal">
+        <div class="glass rounded-2xl p-6 text-center">
+          <div class="text-3xl font-bold gradient-text font-display">3rd</div>
+          <div class="text-sm text-slate-400 mt-1">Year BCA</div>
+        </div>
+        <div class="glass rounded-2xl p-6 text-center">
+          <div class="text-3xl font-bold gradient-text font-display">4+</div>
+          <div class="text-sm text-slate-400 mt-1">Certifications</div>
+        </div>
+        <div class="glass rounded-2xl p-6 text-center col-span-2 md:col-span-1">
+          <div class="text-3xl font-bold gradient-text font-display">IIT</div>
+          <div class="text-sm text-slate-400 mt-1">Palakkad Intern</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-24 relative">
+  <div class="blob w-80 h-80 bg-indigo-600 left-1/3 top-1/4"></div>
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
+    <div class="reveal">
+      <p class="text-sky-400 font-medium mb-2">02 — Skills</p>
+      <h2 class="text-4xl font-bold mb-10">Technical Toolkit</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-x-12 gap-y-6">
+      <div class="reveal" data-skill="90">
+        <div class="flex justify-between mb-2"><span class="font-medium">Python</span><span class="text-slate-400 text-sm">90%</span></div>
+        <div class="skill-bar h-2.5 bg-slate-800 rounded-full overflow-hidden"><span></span></div>
+      </div>
+      <div class="reveal" data-skill="80">
+        <div class="flex justify-between mb-2"><span class="font-medium">SQL</span><span class="text-slate-400 text-sm">80%</span></div>
+        <div class="skill-bar h-2.5 bg-slate-800 rounded-full overflow-hidden"><span></span></div>
+      </div>
+      <div class="reveal" data-skill="78">
+        <div class="flex justify-between mb-2"><span class="font-medium">C Programming</span><span class="text-slate-400 text-sm">78%</span></div>
+        <div class="skill-bar h-2.5 bg-slate-800 rounded-full overflow-hidden"><span></span></div>
+      </div>
+      <div class="reveal" data-skill="85">
+        <div class="flex justify-between mb-2"><span class="font-medium">Microsoft Excel</span><span class="text-slate-400 text-sm">85%</span></div>
+        <div class="skill-bar h-2.5 bg-slate-800 rounded-full overflow-hidden"><span></span></div>
+      </div>
+      <div class="reveal" data-skill="75">
+        <div class="flex justify-between mb-2"><span class="font-medium">Computer Networking</span><span class="text-slate-400 text-sm">75%</span></div>
+        <div class="skill-bar h-2.5 bg-slate-800 rounded-full overflow-hidden"><span></span></div>
+      </div>
+      <div class="reveal" data-skill="82">
+        <div class="flex justify-between mb-2"><span class="font-medium">Data Analytics</span><span class="text-slate-400 text-sm">82%</span></div>
+        <div class="skill-bar h-2.5 bg-slate-800 rounded-full overflow-hidden"><span></span></div>
+      </div>
+    </div>
+    <div class="flex flex-wrap gap-3 mt-12 reveal">
+      <span class="px-4 py-2 rounded-full glass text-sm">Data Visualization</span>
+      <span class="px-4 py-2 rounded-full glass text-sm">Problem Solving</span>
+      <span class="px-4 py-2 rounded-full glass text-sm">e-Sim</span>
+      <span class="px-4 py-2 rounded-full glass text-sm">GIMP</span>
+      <span class="px-4 py-2 rounded-full glass text-sm">Database Design</span>
+      <span class="px-4 py-2 rounded-full glass text-sm">Analytical Thinking</span>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="py-24 relative">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal">
+      <p class="text-sky-400 font-medium mb-2">03 — Education &amp; Certifications</p>
+      <h2 class="text-4xl font-bold mb-10">Learning Journey</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass rounded-2xl p-7 reveal">
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">🎓</div>
+          <div>
+            <h3 class="font-display font-semibold text-lg mb-1">Bachelor of Computer Applications (BCA)</h3>
+            <p class="text-sky-300 text-sm mb-2">3rd Year • Ongoing</p>
+            <p class="text-slate-400 text-sm">Building strong foundations in programming, databases, networking and software development.</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-7 reveal">
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">🏛️</div>
+          <div>
+            <h3 class="font-display font-semibold text-lg mb-1">Add-on Courses — IIT Bombay</h3>
+            <p class="text-sky-300 text-sm mb-2">Certified • Online</p>
+            <p class="text-slate-400 text-sm">Specialised training in e-Sim (circuit simulation) and GIMP (digital image editing), among other tools.</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-7 reveal">
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">📊</div>
+          <div>
+            <h3 class="font-display font-semibold text-lg mb-1">Data Analytics — Srishti Innovative</h3>
+            <p class="text-sky-300 text-sm mb-2">Certified Add-on Course</p>
+            <p class="text-slate-400 text-sm">Hands-on training in data analysis techniques, tools and real-world data interpretation.</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-7 reveal">
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">💼</div>
+          <div>
+            <h3 class="font-display font-semibold text-lg mb-1">Internship — IIT Palakkad</h3>
+            <p class="text-sky-300 text-sm mb-2">Currently Ongoing</p>
+            <p class="text-slate-400 text-sm">Gaining valuable industry and research exposure while applying technical skills in a professional setting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE / GOALS -->
+<section id="experience" class="py-24 relative">
+  <div class="blob w-80 h-80 bg-sky-600 right-0 top-1/3"></div>
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
+    <div class="reveal">
+      <p class="text-sky-400 font-medium mb-2">04 — Career Goals</p>
+      <h2 class="text-4xl font-bold mb-10">Where I'm Headed</h2>
+    </div>
+    <div class="glass rounded-2xl p-8 md:p-10 reveal">
+      <p class="text-lg text-slate-300 leading-relaxed mb-6">I'm actively seeking opportunities where I can grow and contribute in:</p>
+      <div class="grid sm:grid-cols-3 gap-5">
+        <div class="text-center p-5 rounded-xl bg-slate-800/40">
+          <div class="text-3xl mb-2">📈</div>
+          <h3 class="font-semibold mb-1">Data Analytics</h3>
+          <p class="text-slate-400 text-sm">Transforming raw data into actionable business insights.</p>
+        </div>
+        <div class="text-center p-5 rounded-xl bg-slate-800/40">
+          <div class="text-3xl mb-2">💻</div>
+          <h3 class="font-semibold mb-1">Programming</h3>
+          <p class="text-slate-400 text-sm">Developing clean, efficient and scalable software solutions.</p>
+        </div>
+        <div class="text-center p-5 rounded-xl bg-slate-800/40">
+          <div class="text-3xl mb-2">🌐</div>
+          <h3 class="font-semibold mb-1">Tech &amp; Networking</h3>
+          <p class="text-slate-400 text-sm">Applying technical knowledge across related IT domains.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 relative">
+  <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+    <div class="reveal">
+      <p class="text-sky-400 font-medium mb-2">05 — Contact</p>
+      <h2 class="text-4xl md:text-5xl font-bold mb-5">Let's Work <span class="gradient-text">Together</span></h2>
+      <p class="text-slate-400 max-w-xl mx-auto mb-10">Open to internships, job opportunities, and collaborations in data analytics and programming. Feel free to reach out!</p>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-5">
+      <a href="tel:+919846857357" class="glass rounded-2xl p-6 block reveal">
+        <div class="text-2xl mb-2">📞</div>
+        <div class="font-medium">Phone</div>
+        <div class="text-slate-400 text-sm mt-1">+91 98468 57357</div>
+      </a>
+      <a href="https://www.linkedin.com/in/omkar-kalyanaraman-9846a85b7" target="_blank" rel="noopener" class="glass rounded-2xl p-6 block reveal">
+        <div class="text-2xl mb-2">💼</div>
+        <div class="font-medium">LinkedIn</div>
+        <div class="text-slate-400 text-sm mt-1">Connect with me</div>
+      </a>
+      <a href="https://wa.me/919846857357" target="_blank" rel="noopener" class="glass rounded-2xl p-6 block reveal">
+        <div class="text-2xl mb-2">💬</div>
+        <div class="font-medium">WhatsApp</div>
+        <div class="text-slate-400 text-sm mt-1">Message me</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+  <p>© <span id="year"></span> Omkar Kalyanaraman. Built with passion &amp; hosted on GitHub Pages.</p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Nav background on scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 30) {
+      nav.classList.add('bg-slate-900/80','backdrop-blur-md','shadow-lg','shadow-black/20');
+    } else {
+      nav.classList.remove('bg-slate-900/80','backdrop-blur-md','shadow-lg','shadow-black/20');
+    }
+  });
+
+  // Reveal on scroll + skill bars
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('show');
+        if (e.target.dataset.skill) {
+          const bar = e.target.querySelector('.skill-bar > span');
+          if (bar) bar.style.width = e.target.dataset.skill + '%';
+        }
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
